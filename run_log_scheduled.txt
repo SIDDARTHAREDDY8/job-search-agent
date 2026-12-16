@@ -12804,3 +12804,81 @@
 [2026-12-15 05:58:20] ======================================================================
 [2026-12-15 05:58:20] ✓ Run Complete
 [2026-12-15 05:58:20] ======================================================================
+[2026-12-16 04:00:13] ======================================================================
+[2026-12-16 04:00:13] JOB SEARCH AGENT - Starting Scrape
+[2026-12-16 04:00:13] ======================================================================
+[2026-12-16 04:00:13] Previously seen jobs: 4083
+[2026-12-16 04:00:13] 
+▶ Role: Full Stack Developer
+[2026-12-16 04:00:13]   Searching: 'Full Stack Developer' in Ohio, US...
+[2026-12-16 04:00:18]     Found 2 jobs (0 new)
+[2026-12-16 04:00:18]   Searching: 'Full Stack Engineer' in Ohio, US...
+[2026-12-16 04:00:23]     Found 1 jobs (0 new)
+[2026-12-16 04:00:23]   Searching: 'Full Stack Developer' in Cincinnati, Ohio...
+[2026-12-16 04:00:38]   [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443)
+[2026-12-16 04:00:38]     Found 0 jobs (0 new)
+[2026-12-16 04:00:38]   Searching: 'Full Stack Engineer' in Cincinnati, Ohio...
+[2026-12-16 04:00:45]     Found 1 jobs (1 new)
+[2026-12-16 04:00:45]   Searching: 'Full Stack Developer' in USA...
+[2026-12-16 04:00:46]     Found 0 jobs (1 new)
+[2026-12-16 04:00:46]   Searching: 'Full Stack Engineer' in USA...
+[2026-12-16 04:00:48]     Found 1 jobs (2 new)
+[2026-12-16 04:00:48] 
+▶ Role: Software Engineer
+[2026-12-16 04:00:48]   Searching: 'Software Engineer' in Ohio, US...
+[2026-12-16 04:01:03]   [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443)
+[2026-12-16 04:01:03]     Found 0 jobs (0 new)
+[2026-12-16 04:01:03]   Searching: 'Software Developer' in Ohio, US...
+[2026-12-16 04:01:04]     Found 10 jobs (7 new)
+[2026-12-16 04:01:04]   Searching: 'Software Engineer' in Cincinnati, Ohio...
+[2026-12-16 04:01:19]   [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443)
+[2026-12-16 04:01:19]     Found 0 jobs (7 new)
+[2026-12-16 04:01:19]   Searching: 'Software Developer' in Cincinnati, Ohio...
+[2026-12-16 04:01:34]   [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443)
+[2026-12-16 04:01:34]     Found 0 jobs (7 new)
+[2026-12-16 04:01:34]   Searching: 'Software Engineer' in USA...
+[2026-12-16 04:01:35]     Found 10 jobs (17 new)
+[2026-12-16 04:01:35]   Searching: 'Software Developer' in USA...
+[2026-12-16 04:01:50]   [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443)
+[2026-12-16 04:01:50]     Found 0 jobs (17 new)
+[2026-12-16 04:01:50] 
+▶ Role: Data Engineer
+[2026-12-16 04:01:50]   Searching: 'Data Engineer' in Ohio, US...
+[2026-12-16 04:02:05]   [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443)
+[2026-12-16 04:02:05]     Found 0 jobs (0 new)
+[2026-12-16 04:02:05]   Searching: 'ETL Developer' in Ohio, US...
+[2026-12-16 04:02:07]     Found 0 jobs (0 new)
+[2026-12-16 04:02:07]   Searching: 'Data Engineer' in Cincinnati, Ohio...
+[2026-12-16 04:02:22]   [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443)
+[2026-12-16 04:02:22]     Found 0 jobs (0 new)
+[2026-12-16 04:02:22]   Searching: 'ETL Developer' in Cincinnati, Ohio...
+[2026-12-16 04:02:36]     Found 2 jobs (2 new)
+[2026-12-16 04:02:36]   Searching: 'Data Engineer' in USA...
+[2026-12-16 04:02:37]     Found 10 jobs (11 new)
+[2026-12-16 04:02:37]   Searching: 'ETL Developer' in USA...
+[2026-12-16 04:02:52]   [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443)
+[2026-12-16 04:02:52]     Found 0 jobs (11 new)
+[2026-12-16 04:02:52] 
+▶ Role: Data Analyst
+[2026-12-16 04:02:52]   Searching: 'Data Analyst' in Ohio, US...
+[2026-12-16 04:02:54]     Found 1 jobs (1 new)
+[2026-12-16 04:02:54]   Searching: 'Business Analyst' in Ohio, US...
+[2026-12-16 04:02:55]     Found 6 jobs (5 new)
+[2026-12-16 04:02:55]   Searching: 'Data Analyst' in Cincinnati, Ohio...
+[2026-12-16 04:02:57]     Found 1 jobs (6 new)
+[2026-12-16 04:02:57]   Searching: 'Business Analyst' in Cincinnati, Ohio...
+[2026-12-16 04:02:58]     Found 4 jobs (8 new)
+[2026-12-16 04:02:58]   Searching: 'Data Analyst' in USA...
+[2026-12-16 04:03:00]     Found 4 jobs (12 new)
+[2026-12-16 04:03:00]   Searching: 'Business Analyst' in USA...
+[2026-12-16 04:03:15]   [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443)
+[2026-12-16 04:03:15]     Found 0 jobs (12 new)
+[2026-12-16 04:03:15] 
+======================================================================
+[2026-12-16 04:03:15] Total API results: 53
+[2026-12-16 04:03:15] New jobs found: 42
+[2026-12-16 04:03:15] ✓ Saved 42 jobs to jobs_scheduled.csv
+[2026-12-16 04:03:15] Total jobs in database: 4125
+[2026-12-16 04:03:15] ======================================================================
+[2026-12-16 04:03:15] ✓ Run Complete
+[2026-12-16 04:03:15] ======================================================================
